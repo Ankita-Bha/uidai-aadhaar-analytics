@@ -1,0 +1,11 @@
+{
+"name": "python-core",
+"image": "python-ml-base:core",
+"workspaceFolder": "/workspace",
+"mounts": [
+"source=${localWorkspaceFolder},target=/workspace,type=bind"
+],
+"features": {
+    "ghcr.io/devcontainers/features/git:1": {}
+  }
+}
