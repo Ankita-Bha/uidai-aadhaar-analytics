@@ -1,0 +1,2 @@
+Early-Warning Framework Summary:
+By combining enrolment stress, demographic coverage drift, and biometric age-load risk, this framework identifies states requiring immediate intervention, monitoring, or routine operation. The approach enables proactive, targeted action rather than reactive, volume-based assessment.

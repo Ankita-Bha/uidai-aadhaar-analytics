@@ -1,0 +1,53 @@
+state,enrolment_risk,demographic_risk,biometric_risk,overall_system_health
+Chandigarh,low,high,high,critical
+Andhra Pradesh,low,high,high,critical
+Uttar Pradesh,low,high,high,critical
+West Bengal,low,high,high,critical
+Westbengal,unknown,unknown,low,stable
+Westbengal,unknown,unknown,low,stable
+Dadra and Nagar Haveli and Daman and Diu,low,unknown,,stable
+Haryana,low,medium,low,stable
+West  Bengal,low,unknown,low,stable
+Daman and Diu,low,unknown,,stable
+Lakshadweep,low,unknown,low,stable
+Ladakh,low,unknown,medium,stable
+Jammu & Kashmir,low,unknown,low,stable
+Telangana,low,medium,low,stable
+Jammu and Kashmir,medium,unknown,,stable
+Andaman & Nicobar Islands,low,unknown,low,stable
+100000,low,unknown,,stable
+Dadra and Nagar Haveli,low,unknown,,stable
+Andaman and Nicobar Islands,low,unknown,,stable
+West Bengal,low,high,low,watchlist
+Assam,low,high,low,watchlist
+Kerala,low,high,low,watchlist
+Karnataka,low,high,low,watchlist
+Jharkhand,low,high,low,watchlist
+Uttarakhand,low,high,low,watchlist
+Himachal Pradesh,low,high,low,watchlist
+West Bengal,low,high,low,watchlist
+Manipur,low,high,low,watchlist
+Arunachal Pradesh,low,high,low,watchlist
+Delhi,low,high,low,watchlist
+Meghalaya,medium,high,low,watchlist
+Madhya Pradesh,low,high,low,watchlist
+Daman & Diu,low,unknown,high,watchlist
+Tripura,low,high,low,watchlist
+Gujarat,low,high,low,watchlist
+Puducherry,low,high,low,watchlist
+Pondicherry,low,high,low,watchlist
+Tamil Nadu,low,high,low,watchlist
+Mizoram,low,high,low,watchlist
+Goa,low,high,low,watchlist
+Punjab,low,high,low,watchlist
+Rajasthan,low,high,low,watchlist
+Orissa,low,high,low,watchlist
+Nagaland,low,high,low,watchlist
+Bihar,low,high,low,watchlist
+Maharashtra,low,high,low,watchlist
+Chhattisgarh,low,high,low,watchlist
+Andhra Pradesh,low,high,medium,watchlist
+Odisha,low,high,low,watchlist
+Odisha,low,high,low,watchlist
+Sikkim,low,high,low,watchlist
+Odisha,low,high,low,watchlist
